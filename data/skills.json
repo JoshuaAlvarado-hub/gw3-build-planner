@@ -1,0 +1,152 @@
+{
+  "professions": [
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "icon": "⚔️",
+      "color": "#c8a84b",
+      "stats": { "power": 120, "toughness": 80, "vitality": 100 }
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalist",
+      "icon": "🔥",
+      "color": "#e05c36",
+      "stats": { "power": 80, "toughness": 50, "vitality": 70 }
+    },
+    {
+      "id": "ranger",
+      "name": "Ranger",
+      "icon": "🏹",
+      "color": "#6db33f",
+      "stats": { "power": 100, "toughness": 70, "vitality": 90 }
+    },
+    {
+      "id": "necromancer",
+      "name": "Necromancer",
+      "icon": "💀",
+      "color": "#8b4a8b",
+      "stats": { "power": 90, "toughness": 60, "vitality": 110 }
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian",
+      "icon": "🛡️",
+      "color": "#72a6d4",
+      "stats": { "power": 100, "toughness": 110, "vitality": 90 }
+    },
+    {
+      "id": "mesmer",
+      "name": "Mesmer",
+      "icon": "🌀",
+      "color": "#b679c4",
+      "stats": { "power": 85, "toughness": 65, "vitality": 80 }
+    }
+  ],
+  "skills": {
+    "warrior": [
+      { "id": "w1", "slot": 1, "name": "Slash", "type": "auto", "desc": "A swift melee slash.", "cost": 0, "cooldown": 0 },
+      { "id": "w2", "slot": 2, "name": "Hundred Blades", "type": "active", "desc": "Strike rapidly in a flurry of blows.", "cost": 10, "cooldown": 8 },
+      { "id": "w3", "slot": 3, "name": "Whirlwind Attack", "type": "active", "desc": "Spin through enemies dealing damage.", "cost": 10, "cooldown": 10 },
+      { "id": "w4", "slot": 4, "name": "Shield Bash", "type": "utility", "desc": "Stun a nearby foe.", "cost": 5, "cooldown": 15 },
+      { "id": "w5", "slot": 5, "name": "Rampage", "type": "elite", "desc": "Enter a powerful rampage stance.", "cost": 0, "cooldown": 90 },
+      { "id": "w6", "slot": 6, "name": "Endure Pain", "type": "utility", "desc": "Become invulnerable briefly.", "cost": 0, "cooldown": 30 },
+      { "id": "w7", "slot": 7, "name": "Bull's Charge", "type": "utility", "desc": "Charge forward, knocking down foes.", "cost": 0, "cooldown": 20 },
+      { "id": "w8", "slot": 8, "name": "Balanced Stance", "type": "utility", "desc": "Gain stability.", "cost": 0, "cooldown": 25 }
+    ],
+    "elementalist": [
+      { "id": "e1", "slot": 1, "name": "Fireball", "type": "auto", "desc": "Hurl a ball of fire.", "cost": 0, "cooldown": 0 },
+      { "id": "e2", "slot": 2, "name": "Lava Font", "type": "active", "desc": "Summon a font of lava.", "cost": 10, "cooldown": 6 },
+      { "id": "e3", "slot": 3, "name": "Meteor Shower", "type": "elite", "desc": "Rain meteors on your foes.", "cost": 0, "cooldown": 60 },
+      { "id": "e4", "slot": 4, "name": "Arcane Wave", "type": "utility", "desc": "Unleash arcane energy.", "cost": 5, "cooldown": 12 },
+      { "id": "e5", "slot": 5, "name": "Glyph of Storms", "type": "utility", "desc": "Call a storm of elements.", "cost": 0, "cooldown": 30 },
+      { "id": "e6", "slot": 6, "name": "Mist Form", "type": "utility", "desc": "Transform into mist.", "cost": 0, "cooldown": 60 },
+      { "id": "e7", "slot": 7, "name": "Armor of Earth", "type": "utility", "desc": "Gain protection and stability.", "cost": 0, "cooldown": 40 },
+      { "id": "e8", "slot": 8, "name": "Tornado", "type": "elite", "desc": "Transform into a tornado.", "cost": 0, "cooldown": 90 }
+    ],
+    "ranger": [
+      { "id": "r1", "slot": 1, "name": "Long Range Shot", "type": "auto", "desc": "Fire an arrow at range.", "cost": 0, "cooldown": 0 },
+      { "id": "r2", "slot": 2, "name": "Rapid Fire", "type": "active", "desc": "Fire a rapid burst of arrows.", "cost": 10, "cooldown": 8 },
+      { "id": "r3", "slot": 3, "name": "Hunter's Shot", "type": "active", "desc": "Mark your target.", "cost": 5, "cooldown": 10 },
+      { "id": "r4", "slot": 4, "name": "Call of the Wild", "type": "utility", "desc": "Buff your pet and allies.", "cost": 0, "cooldown": 20 },
+      { "id": "r5", "slot": 5, "name": "Entangle", "type": "elite", "desc": "Root nearby foes in vines.", "cost": 0, "cooldown": 60 },
+      { "id": "r6", "slot": 6, "name": "Signet of Stone", "type": "utility", "desc": "Your pet becomes invulnerable.", "cost": 0, "cooldown": 40 },
+      { "id": "r7", "slot": 7, "name": "Quickening Zephyr", "type": "utility", "desc": "Gain swiftness and quickness.", "cost": 0, "cooldown": 25 },
+      { "id": "r8", "slot": 8, "name": "Spirit of Nature", "type": "elite", "desc": "Summon a healing spirit.", "cost": 0, "cooldown": 90 }
+    ],
+    "necromancer": [
+      { "id": "n1", "slot": 1, "name": "Life Siphon", "type": "auto", "desc": "Drain life from your foe.", "cost": 0, "cooldown": 0 },
+      { "id": "n2", "slot": 2, "name": "Dark Pact", "type": "active", "desc": "Sacrifice health to cripple foes.", "cost": 10, "cooldown": 8 },
+      { "id": "n3", "slot": 3, "name": "Lich Form", "type": "elite", "desc": "Transform into a powerful lich.", "cost": 0, "cooldown": 120 },
+      { "id": "n4", "slot": 4, "name": "Blood is Power", "type": "utility", "desc": "Sacrifice health for might.", "cost": 0, "cooldown": 20 },
+      { "id": "n5", "slot": 5, "name": "Plague", "type": "elite", "desc": "Transform into a plague creature.", "cost": 0, "cooldown": 90 },
+      { "id": "n6", "slot": 6, "name": "Well of Suffering", "type": "utility", "desc": "Create a well of torment.", "cost": 0, "cooldown": 25 },
+      { "id": "n7", "slot": 7, "name": "Spectral Walk", "type": "utility", "desc": "Leave a spectral form behind.", "cost": 0, "cooldown": 40 },
+      { "id": "n8", "slot": 8, "name": "Summon Flesh Golem", "type": "utility", "desc": "Summon a flesh golem.", "cost": 0, "cooldown": 30 }
+    ],
+    "guardian": [
+      { "id": "g1", "slot": 1, "name": "Strike", "type": "auto", "desc": "A basic sword strike.", "cost": 0, "cooldown": 0 },
+      { "id": "g2", "slot": 2, "name": "Symbol of Wrath", "type": "active", "desc": "Burn foes in holy fire.", "cost": 10, "cooldown": 8 },
+      { "id": "g3", "slot": 3, "name": "Binding Blade", "type": "active", "desc": "Chain nearby foes.", "cost": 5, "cooldown": 12 },
+      { "id": "g4", "slot": 4, "name": "Shelter", "type": "utility", "desc": "Block attacks with a shield.", "cost": 0, "cooldown": 25 },
+      { "id": "g5", "slot": 5, "name": "Tome of Courage", "type": "elite", "desc": "Open a tome of healing.", "cost": 0, "cooldown": 120 },
+      { "id": "g6", "slot": 6, "name": "Stand Your Ground", "type": "utility", "desc": "Grant stability to allies.", "cost": 0, "cooldown": 30 },
+      { "id": "g7", "slot": 7, "name": "Wall of Reflection", "type": "utility", "desc": "Reflect projectiles.", "cost": 0, "cooldown": 40 },
+      { "id": "g8", "slot": 8, "name": "Renewed Focus", "type": "elite", "desc": "Recharge all virtues.", "cost": 0, "cooldown": 90 }
+    ],
+    "mesmer": [
+      { "id": "m1", "slot": 1, "name": "Mind Slash", "type": "auto", "desc": "Slash the mind of your foe.", "cost": 0, "cooldown": 0 },
+      { "id": "m2", "slot": 2, "name": "Phantasmal Berserker", "type": "active", "desc": "Create an attacking phantasm.", "cost": 10, "cooldown": 10 },
+      { "id": "m3", "slot": 3, "name": "Illusionary Wave", "type": "active", "desc": "Push foes back with illusion.", "cost": 5, "cooldown": 12 },
+      { "id": "m4", "slot": 4, "name": "Blink", "type": "utility", "desc": "Teleport to a location.", "cost": 0, "cooldown": 20 },
+      { "id": "m5", "slot": 5, "name": "Moa Morph", "type": "elite", "desc": "Transform a foe into a moa.", "cost": 0, "cooldown": 120 },
+      { "id": "m6", "slot": 6, "name": "Mirror Images", "type": "utility", "desc": "Create two clones.", "cost": 0, "cooldown": 30 },
+      { "id": "m7", "slot": 7, "name": "Signet of Midnight", "type": "utility", "desc": "Blind nearby foes.", "cost": 0, "cooldown": 25 },
+      { "id": "m8", "slot": 8, "name": "Time Warp", "type": "elite", "desc": "Create a field of haste.", "cost": 0, "cooldown": 90 }
+    ]
+  },
+  "traitlines": {
+    "warrior": [
+      { "id": "wt1", "name": "Strength", "desc": "Increases power and might duration." },
+      { "id": "wt2", "name": "Arms", "desc": "Enhances condition damage and bleeds." },
+      { "id": "wt3", "name": "Defense", "desc": "Improves toughness and endurance." },
+      { "id": "wt4", "name": "Tactics", "desc": "Boosts boon duration and support." },
+      { "id": "wt5", "name": "Discipline", "desc": "Enhances burst skills and adrenaline." }
+    ],
+    "elementalist": [
+      { "id": "et1", "name": "Fire Magic", "desc": "Enhances fire attunement skills." },
+      { "id": "et2", "name": "Air Magic", "desc": "Improves lightning and mobility." },
+      { "id": "et3", "name": "Earth Magic", "desc": "Increases toughness and conditions." },
+      { "id": "et4", "name": "Water Magic", "desc": "Boosts healing and chill." },
+      { "id": "et5", "name": "Arcane", "desc": "Improves attunement switching." }
+    ],
+    "ranger": [
+      { "id": "rt1", "name": "Marksmanship", "desc": "Enhances bow damage." },
+      { "id": "rt2", "name": "Skirmishing", "desc": "Improves traps and evasion." },
+      { "id": "rt3", "name": "Wilderness Survival", "desc": "Boosts survivability outdoors." },
+      { "id": "rt4", "name": "Nature Magic", "desc": "Enhances spirit skills." },
+      { "id": "rt5", "name": "Beastmastery", "desc": "Improves pet skills and bonding." }
+    ],
+    "necromancer": [
+      { "id": "nt1", "name": "Spite", "desc": "Increases power and vulnerability." },
+      { "id": "nt2", "name": "Curses", "desc": "Enhances conditions and poisons." },
+      { "id": "nt3", "name": "Death Magic", "desc": "Boosts minions and protection." },
+      { "id": "nt4", "name": "Blood Magic", "desc": "Improves life steal and healing." },
+      { "id": "nt5", "name": "Soul Reaping", "desc": "Enhances death shroud." }
+    ],
+    "guardian": [
+      { "id": "gt1", "name": "Zeal", "desc": "Enhances symbol skills." },
+      { "id": "gt2", "name": "Radiance", "desc": "Improves burning and criticals." },
+      { "id": "gt3", "name": "Valor", "desc": "Boosts blocking and aegis." },
+      { "id": "gt4", "name": "Honor", "desc": "Enhances support and healing." },
+      { "id": "gt5", "name": "Virtues", "desc": "Improves virtue skills." }
+    ],
+    "mesmer": [
+      { "id": "mt1", "name": "Domination", "desc": "Enhances interrupts and control." },
+      { "id": "mt2", "name": "Dueling", "desc": "Improves phantasms and evasion." },
+      { "id": "mt3", "name": "Chaos", "desc": "Boosts random boons and confusion." },
+      { "id": "mt4", "name": "Inspiration", "desc": "Enhances support and healing." },
+      { "id": "mt5", "name": "Illusions", "desc": "Improves clone and phantasm damage." }
+    ]
+  }
+}

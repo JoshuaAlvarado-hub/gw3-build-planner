@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GW3 Build Planner — Tyria Build Forge</title>
+  <meta name="description" content="Plan and share your Guild Wars 3 builds. Choose your profession, slot skills, pick traits, and share with your guild." />
+  <meta property="og:title" content="GW3 Build Planner" />
+  <meta property="og:description" content="Theorycraft your GW3 builds before launch." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="app-wrap">
+
+    <!-- Header -->
+    <header>
+      <h1 class="site-title">Tyria Build Forge <span class="beta-badge">Beta</span></h1>
+      <p class="site-subtitle">Guild Wars 3 — Build Planner</p>
+    </header>
+
+    <!-- Notice -->
+    <div class="notice">
+      ⚔ Skills and classes are placeholder data until GW3 launches. Update <code>data/skills.json</code> when official info drops.
+    </div>
+
+    <!-- Profession Picker -->
+    <div class="section-label">Choose Profession</div>
+    <div class="profession-grid" id="profession-grid"></div>
+
+    <!-- Main Builder Layout -->
+    <div class="builder-layout">
+
+      <!-- Left Column -->
+      <div>
+
+        <!-- Skill Bar -->
+        <div class="panel">
+          <div class="panel-title">Skill Bar</div>
+          <div class="skill-bar" id="skill-bar"></div>
+          <div class="skill-bar-label">Click a slot to select it, then click a skill below to assign it. Click a filled slot to remove it.</div>
+        </div>
+
+        <!-- Available Skills -->
+        <div class="panel">
+          <div class="panel-title">Available Skills</div>
+          <div id="skill-list-placeholder" class="empty-state">Select a profession to see skills.</div>
+          <div class="skill-list" id="skill-list"></div>
+        </div>
+
+        <!-- Traitlines -->
+        <div class="panel">
+          <div class="panel-title">Trait Lines</div>
+          <div id="traitlines-placeholder" class="empty-state">Select a profession to see trait lines.</div>
+          <div class="traitlines" id="traitlines"></div>
+          <div class="traitline-limit" id="trait-limit">0 / 3 selected</div>
+        </div>
+
+      </div>
+
+      <!-- Right Column -->
+      <div>
+
+        <!-- Stats -->
+        <div class="panel">
+          <div class="panel-title">Build Stats</div>
+          <div class="stat-grid">
+            <div class="stat-row">
+              <span class="stat-name">Power</span>
+              <span class="stat-value" id="stat-power">—</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Toughness</span>
+              <span class="stat-value" id="stat-toughness">—</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Vitality</span>
+              <span class="stat-value" id="stat-vitality">—</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-name">Skills Slotted</span>
+              <span class="stat-value" id="stat-skills">—</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Build Name -->
+        <div class="panel">
+          <div class="panel-title">Build Name</div>
+          <div class="build-name-wrap">
+            <input
+              type="text"
+              class="build-name-input"
+              id="build-name"
+              placeholder="Name your build…"
+              maxlength="40"
+            />
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" onclick="saveBuild()">Save Build</button>
+            <button class="btn btn-danger" onclick="clearBuild()">Clear</button>
+          </div>
+        </div>
+
+        <!-- Share -->
+        <div class="panel">
+          <div class="panel-title">Share</div>
+          <div class="share-url-wrap">
+            <input type="text" class="share-url-input" id="share-url" readonly />
+            <button class="btn btn-primary" onclick="copyShareURL()">Copy</button>
+          </div>
+          <div class="copy-feedback" id="copy-feedback"></div>
+        </div>
+
+        <!-- Saved Builds -->
+        <div class="panel">
+          <div class="panel-title">Saved Builds</div>
+          <div class="saved-builds-list" id="saved-builds-list">
+            <div class="empty-state">No saved builds yet.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        Tyria Build Forge — an unofficial fan tool for Guild Wars 3 &nbsp;·&nbsp;
+        Built by <a href="https://joshalvarado.com" target="_blank" rel="noopener">Josh Alvarado</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/JoshuaAlvarado-hub" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <p style="margin-top:0.4rem">Not affiliated with ArenaNet or NCSoft.</p>
+    </footer>
+
+  </div>
+
+  <!-- Tooltip -->
+  <div class="tooltip" id="tooltip">
+    <div class="tooltip-name"></div>
+    <div class="tooltip-desc"></div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
